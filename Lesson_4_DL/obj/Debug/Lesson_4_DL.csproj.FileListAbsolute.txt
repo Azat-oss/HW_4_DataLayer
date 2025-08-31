@@ -1,0 +1,8 @@
+C:\Users\az\source\repos\Ado_net_123\Lesson_4_DL\bin\Debug\Lesson_4_DL.exe.config
+C:\Users\az\source\repos\Ado_net_123\Lesson_4_DL\bin\Debug\Lesson_4_DL.exe
+C:\Users\az\source\repos\Ado_net_123\Lesson_4_DL\bin\Debug\Lesson_4_DL.pdb
+C:\Users\az\source\repos\Ado_net_123\Lesson_4_DL\obj\Debug\Lesson_4_DL.csproj.AssemblyReference.cache
+C:\Users\az\source\repos\Ado_net_123\Lesson_4_DL\obj\Debug\Lesson_4_DL.csproj.CoreCompileInputs.cache
+C:\Users\az\source\repos\Ado_net_123\Lesson_4_DL\obj\Debug\Lesson_4_DL.exe
+C:\Users\az\source\repos\Ado_net_123\Lesson_4_DL\obj\Debug\Lesson_4_DL.pdb
+C:\Users\az\source\repos\Ado_net_123\Lesson_4_DL\obj\Debug\Lesson_4_DL.exe.config
